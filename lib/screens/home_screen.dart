@@ -75,7 +75,7 @@ class _HomeScreenState extends State<HomeScreen> {
       builder: (context, _) {
         return UiScaffold(
           appBar: UiAppBar(
-            title: 'Seek',
+            title: 'Finder',
             actions: [UiIconButton(Icons.settings_rounded, tooltip: 'Settings', onPressed: _openSettings)],
           ),
           scrollable: true,

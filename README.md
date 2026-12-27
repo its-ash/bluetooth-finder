@@ -1,8 +1,8 @@
-# Seek
+# Finder
 
 Find lost earbuds, watches and Bluetooth tags with a hot and cold meter.
 
-**[Website](https://seek.itsash.in)** · **[Download APK](https://github.com/its-ash/seek/releases/latest/download/seek.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
+**[Website](https://finder.itsash.in)** · **[Download APK](https://github.com/its-ash/finder/releases/latest/download/finder.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
 
 ## Features
 
@@ -21,11 +21,11 @@ Find lost earbuds, watches and Bluetooth tags with a hot and cold meter.
 
 ## Install
 
-- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Seek from it.
-- **APK**: download the [latest APK](https://github.com/its-ash/seek/releases/latest/download/seek.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
+- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Finder from it.
+- **APK**: download the [latest APK](https://github.com/its-ash/finder/releases/latest/download/finder.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
 
 Requires Android 8.0 (API 26) or later. Allow the Nearby devices permission (Android 12+). On Android 11
-and older Android asks for Location, which it needs for any Bluetooth scan; Seek does not use or store it.
+and older Android asks for Location, which it needs for any Bluetooth scan; Finder does not use or store it.
 
 ## Develop
 
@@ -42,7 +42,7 @@ make deploy   # bump version, build, tag, push, GitHub release (see store.mk)
 
 `make deploy` follows the Ash Store kit (`store.mk`, `store.json`): it bumps the
 version in `pubspec.yaml`, builds, commits, tags `vX.Y.Z`, pushes, and publishes
-a GitHub release with `seek.apk`. Ash Store and the website pick up the new
+a GitHub release with `finder.apk`. Ash Store and the website pick up the new
 version from that release.
 
 ## Project layout

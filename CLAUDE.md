@@ -1,4 +1,4 @@
-# Seek (package: seek / com.itsash.seek)
+# Finder (package: seek / com.itsash.seek)
 
 Finds lost Bluetooth things (earbuds, watch, band, speaker, BLE tags) with a hot/cold meter. Kotlin scans
 and plays sounds; Flutter is the UI (device list, finder, settings).
@@ -57,9 +57,9 @@ Events `{address, name?, rssi, kind: "le"|"classic", type, bonded}`. Errors: `PE
 
 ## Release (Ash Store)
 
-- `store.json` (id `seek`, repo its-ash/seek), `store.mk`, `index.html` + `CNAME` (`seek.itsash.in`).
+- `store.json` (id `seek`, repo its-ash/finder), `store.mk`, `index.html` + `CNAME` (`finder.itsash.in`).
   See `../ash-store/store-kit/STORE.md`.
-- `make deploy` = bump version -> build -> commit, tag `vX.Y.Z`, push -> GitHub release with `seek.apk` ->
+- `make deploy` = bump version -> build -> commit, tag `vX.Y.Z`, push -> GitHub release with `finder.apk` ->
   topics, homepage, Pages. Never create releases, tags or asset names by hand.
 - Do not edit `store.mk` here. Edit `../ash-store/store-kit/store.mk`, then run `make store-sync` at the
   workspace root.

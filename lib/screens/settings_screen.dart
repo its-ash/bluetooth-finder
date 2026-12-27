@@ -54,8 +54,7 @@ class SettingsScreen extends StatelessWidget {
                 ],
               ),
               const UiAppearanceSection(),
-              const UiUpdateSection(storeId: 'seek'),
-              const UiDeveloperSection(),
+              const UiUpdateSection(storeId: 'finder'),
             ],
           );
         },
