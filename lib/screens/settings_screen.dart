@@ -54,7 +54,7 @@ class SettingsScreen extends StatelessWidget {
                 ],
               ),
               const UiAppearanceSection(),
-              const UiUpdateSection(storeId: 'finder'),
+              const UiUpdateSection(storeId: 'bluetooth-finder'),
             ],
           );
         },

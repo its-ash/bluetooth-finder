@@ -17,7 +17,7 @@ class SeekApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return UiApp(
-      title: 'Finder',
+      title: 'Bluetooth Finder',
       home: HomeScreen(platform: platform),
     );
   }
